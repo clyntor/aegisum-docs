@@ -58,6 +58,18 @@
         },
         "parameters": []
       }
+    },
+    "/peers": {
+      "get": {
+        "description": "",
+        "operationId": "get_peers",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
