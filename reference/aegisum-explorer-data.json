@@ -82,6 +82,18 @@
         },
         "parameters": []
       }
+    },
+    "/difficulty": {
+      "get": {
+        "description": "",
+        "operationId": "get_difficulty",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
