@@ -1,5 +1,6 @@
 ---
 title: /network-hashrate
+excerpt: Network hashes per second as of the last mined block.
 api:
   file: aegisum-explorer-data.json
   operationId: get_network-hashrate
