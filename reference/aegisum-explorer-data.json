@@ -6,7 +6,7 @@
   },
   "servers": [
     {
-      "url": "https://explorer.aegisum.com/api"
+      "url": "https://explorer.aegisum.com"
     }
   ],
   "tags": [],

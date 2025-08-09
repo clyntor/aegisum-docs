@@ -1,6 +1,6 @@
 ---
-title: Current Supply
-excerpt: The current circulating supply of Aegisum Coins.
+title: New Endpoint
+excerpt: This is your first endpoint! Edit this page to start documenting your API.
 api:
   file: aegisum-explorer-data.json
   operationId: get_new-endpoint
