@@ -1,5 +1,5 @@
 ---
-title: Supply
+title: Current Supply
 excerpt: The current circulating supply of Aegisum Coins.
 api:
   file: aegisum-explorer-data.json
