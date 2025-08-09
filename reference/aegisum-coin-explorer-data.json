@@ -23,7 +23,18 @@
         }
       }
     },
-    "/": {}
+    "/SUPPLY": {
+      "get": {
+        "description": "",
+        "operationId": "get_SUPPLY",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
+    }
   },
   "components": {
     "securitySchemes": {}
