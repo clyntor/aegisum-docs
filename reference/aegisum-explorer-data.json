@@ -11,7 +11,7 @@
   ],
   "tags": [],
   "paths": {
-    "/supply": {
+    "/api/supply": {
       "get": {
         "summary": "New Endpoint",
         "description": "This is your first endpoint! Edit this page to start documenting your API.",
