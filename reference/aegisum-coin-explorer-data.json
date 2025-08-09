@@ -34,6 +34,18 @@
         },
         "parameters": []
       }
+    },
+    "/max-supply": {
+      "get": {
+        "description": "",
+        "operationId": "get_max-supply",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
