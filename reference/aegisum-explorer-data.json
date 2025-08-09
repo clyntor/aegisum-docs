@@ -34,6 +34,18 @@
         },
         "parameters": []
       }
+    },
+    "/supply": {
+      "get": {
+        "description": "",
+        "operationId": "get_supply",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
