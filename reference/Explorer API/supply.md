@@ -1,5 +1,5 @@
 ---
-title: Supply
+title: /block-height
 api:
   file: aegisum-coin-explorer-data.json
   operationId: get_
