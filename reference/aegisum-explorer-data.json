@@ -94,6 +94,18 @@
         },
         "parameters": []
       }
+    },
+    "/block-height": {
+      "get": {
+        "description": "",
+        "operationId": "get_block-height",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
