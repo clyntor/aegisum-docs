@@ -51,6 +51,18 @@
           ]
         }
       }
+    },
+    "/": {
+      "get": {
+        "description": "",
+        "operationId": "get_",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
