@@ -11,7 +11,18 @@
   ],
   "tags": [],
   "paths": {
-    "/new-endpoint": {}
+    "/coins/aegs": {
+      "get": {
+        "description": "",
+        "operationId": "get_coinsaegs",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
+    }
   },
   "components": {
     "securitySchemes": {}
