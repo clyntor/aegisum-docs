@@ -118,6 +118,18 @@
         },
         "parameters": []
       }
+    },
+    "/price": {
+      "get": {
+        "description": "",
+        "operationId": "get_price",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
