@@ -23,7 +23,7 @@
         }
       }
     },
-    "/SUPPLY": {
+    "/1": {
       "get": {
         "description": "",
         "operationId": "get_SUPPLY",
