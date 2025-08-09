@@ -106,6 +106,18 @@
         },
         "parameters": []
       }
+    },
+    "/market-cap": {
+      "get": {
+        "description": "",
+        "operationId": "get_market-cap",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
