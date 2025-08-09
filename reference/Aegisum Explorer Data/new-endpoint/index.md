@@ -1,4 +1,4 @@
 ---
-title: /supply
+title: Explorer API
 hidden: false
 ---
