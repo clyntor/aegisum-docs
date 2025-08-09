@@ -70,6 +70,18 @@
         },
         "parameters": []
       }
+    },
+    "/network-hashrate": {
+      "get": {
+        "description": "",
+        "operationId": "get_network-hashrate",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
