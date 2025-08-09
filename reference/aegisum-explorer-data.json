@@ -22,6 +22,18 @@
           }
         }
       }
+    },
+    "/api/max-supply": {
+      "get": {
+        "description": "",
+        "operationId": "get_apimax-supply",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
