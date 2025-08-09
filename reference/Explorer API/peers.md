@@ -1,5 +1,6 @@
 ---
 title: /peers
+excerpt: Connected peers to the explorer node.
 api:
   file: aegisum-explorer-data.json
   operationId: get_peers
