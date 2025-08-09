@@ -11,7 +11,30 @@
   ],
   "tags": [],
   "paths": {
-    "/supply": {}
+    "/supply": {
+      "get": {
+        "summary": "New Endpoint",
+        "description": "This is your first endpoint! Edit this page to start documenting your API.",
+        "operationId": "get_new-endpoint",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        }
+      }
+    },
+    "/": {
+      "get": {
+        "description": "",
+        "operationId": "get_",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
+    }
   },
   "components": {
     "securitySchemes": {}
