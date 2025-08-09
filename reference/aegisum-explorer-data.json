@@ -130,6 +130,18 @@
         },
         "parameters": []
       }
+    },
+    "/summary": {
+      "get": {
+        "description": "",
+        "operationId": "get_summary",
+        "responses": {
+          "200": {
+            "description": ""
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
